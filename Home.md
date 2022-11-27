@@ -34,6 +34,9 @@ Password: GnuP@ssw0rd
 ![GnuProxy Control Panel](https://www.mycyberdevops.com/wp-content/uploads/2022/11/Screenshot_20221102_094406-1536x877.png)
 ### GnuProxy Editor
 ![GnuProxy Editor](https://www.mycyberdevops.com/wp-content/uploads/2022/11/Screenshot_20221102_094626-1536x877.png)
+### GnuProxy Logs
+![GnuProxy Logs](https://www.mycyberdevops.com/wp-content/uploads/2022/11/Screenshot_20221102_094442-1536x877.png)
+
 
 ### Watch GnuProxy Video - [GnuProxy Video](https://youtu.be/xAnVReGbTDg)
 
